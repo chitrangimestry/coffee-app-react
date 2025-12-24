@@ -1,0 +1,73 @@
+
+  const coffeeArray = [
+    {
+      id: 1,
+      name: "Espresso",
+      image: coffeeCup,
+      price: 6.50,
+      description: "A strong and bold shot of coffee.",
+    },
+    {
+      id: 2,
+      name: "Cappuccino",
+      image: coffeeCup,
+      price: 8.50,
+      description: "A combination of espresso and steamed milk.",
+    },
+    {
+      id: 3,
+      name: "Latte",
+      image: coffeeCup,
+      price: 7.50,
+      description: "A coffee drink made with espresso and steamed milk.",
+    },
+    {
+      id: 4,
+      name: "Mocha",
+      image: coffeeCup,
+      price: 9.50,
+      description: "A coffee drink made with espresso, chocolate, and steamed milk.",
+    },
+    {
+      id: 5,
+      name: "Americano",
+      image: coffeeCup,
+      price: 7.50,
+      description: "A coffee drink made with espresso and hot water.",
+    },
+    {
+      id: 6,
+      name: "Flat White",
+      image: coffeeCup,
+      price: 7.50,
+      description: "A coffee drink made with espresso and steamed milk, with less foam.",
+    },
+    {
+      id: 7,
+      name: "Macchiato",
+      image: coffeeCup,
+      price: 8.50,
+      description: "A coffee drink made with espresso and steamed milk, with a hint of chocolate.",
+    },
+    {
+      id: 8,
+      name: "Cortado",
+      image: coffeeCup,
+      price: 7.50,
+      description: "A coffee drink made with espresso and steamed milk, with a hint of chocolate.",
+    },
+    {
+      id: 9,
+      name: "Café au Lait",
+      image: coffeeCup,
+      price: 6.50,
+      description: "A coffee drink made with steamed milk.",
+    },
+    {
+      id: 10,
+      name: "Café Latte",
+      image: coffeeCup,
+      price: 7.50,
+      description: "A coffee drink made with espresso and steamed milk.",
+    },
+  ]
